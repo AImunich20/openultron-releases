@@ -24,7 +24,13 @@
 3. ถ้า macOS บอกว่าเปิดไม่ได้ (แอปยังไม่ได้ลงทะเบียนกับ Apple): ไปที่ **System Settings → Privacy & Security** เลื่อนลงแล้วกด **Open Anyway** ทำครั้งเดียว
 4. ครั้งแรกจะมีหน้าต่าง Terminal ถามว่าจะใช้ AI ตัวไหน (มีตัวเลือกฟรี) เปิดใหม่ได้ที่เมนู **Set up AI…**
 
-ไอคอนลูกกลมสีแดงอยู่บนแถบเมนูด้านบน
+## ใช้งาน
+
+- พูดว่า **"อัลตรอน"** แล้วตามด้วยคำสั่ง ลูกละอองดาวจะเลื่อนลงมาจากกล้อง แสดงคำที่คุณพูดและคำตอบ แล้วพับกลับเอง
+- กด **⌃⌥U** เพื่อเปิดแถบแล้วพิมพ์สั่ง
+- เปลี่ยนภาษา ปิดเสียงพูด และตั้งค่าอื่นได้ที่ไอคอนวงกลมสีแดงบนแถบเมนู
+
+ถอดเสียงพูดในเครื่องบน macOS 26 ขึ้นไป รุ่นเก่ากว่าใช้ Whisper ซึ่งช้ากว่า
 
 ## สิทธิ์ที่ macOS จะถาม
 
@@ -42,7 +48,7 @@
 
 ## English
 
-A voice and text AI assistant for the Mac. Download the DMG, drag Ultron to Applications, and open it. If macOS blocks it, use System Settings → Privacy & Security → **Open Anyway**, once: the app isn't notarized by Apple. Updates install from this page.
+A voice and text AI assistant for the Mac. Download the DMG, drag Ultron to Applications, and open it. If macOS blocks it, use System Settings → Privacy & Security → **Open Anyway**, once: the app isn't notarized by Apple. Say "Ultron" and ask, in English or Thai: it slides down from the camera. Control-Option-U opens it to type. Updates install from this page.
 
 ---
 
